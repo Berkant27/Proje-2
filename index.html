@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Burç Yorumu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <div id="stars"></div>
+  <div id="stars2"></div>
+  <div id="stars3"></div>
+
+  <div class="container">
+
+    <h1 class="title">Günlük Burç Yorumu</h1>
+
+    <div class="card">
+      <label>Burcunu Seç:</label>
+      <select id="sign">
+        <option>Koç</option><option>Boğa</option><option>İkizler</option>
+        <option>Yengeç</option><option>Aslan</option><option>Başak</option>
+        <option>Terazi</option><option>Akrep</option><option>Yay</option>
+        <option>Oğlak</option><option>Kova</option><option>Balık</option>
+      </select>
+      <button id="show">Yorum Göster</button>
+
+      <div id="output"></div>
+    </div>
+
+    <div class="card">
+      <label>Uyumluluk Hesapla:</label>
+      <div class="flex">
+        <select id="s1">
+          <option>Koç</option><option>Boğa</option><option>İkizler</option>
+          <option>Yengeç</option><option>Aslan</option><option>Başak</option>
+          <option>Terazi</option><option>Akrep</option><option>Yay</option>
+          <option>Oğlak</option><option>Kova</option><option>Balık</option>
+        </select>
+
+        <select id="s2">
+          <option>Koç</option><option>Boğa</option><option>İkizler</option>
+          <option>Yengeç</option><option>Aslan</option><option>Başak</option>
+          <option>Terazi</option><option>Akrep</option><option>Yay</option>
+          <option>Oğlak</option><option>Kova</option><option>Balık</option>
+        </select>
+      </div>
+
+      <button id="calc">Uyumu Göster</button>
+
+      <div id="compat"></div>
+      <div id="barContainer"><div id="bar"></div></div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
